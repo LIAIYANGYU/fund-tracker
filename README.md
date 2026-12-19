@@ -40,7 +40,7 @@ EXIT;
 
 ### 3. 修改配置
 
-编辑 `src/main/resources/application.properties`，把数据库账号密码改成上面设置的：
+编辑 `src/main/resources/application.properties`，把数据库账号密码改成上面设置的：1111
 
 ```properties
 spring.datasource.password=fundtracker
