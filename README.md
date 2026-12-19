@@ -18,7 +18,7 @@
 
 ```powershell
 Start-Service MySQL80
-```
+```ss
 
 ### 2. 创建专用库和账号
 
